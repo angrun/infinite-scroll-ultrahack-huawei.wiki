@@ -20,7 +20,15 @@ Finally we took first measurement:
 ---------
 
 *GOAL*:
-- Improve both apps performance
+- Improve both apps performances
+- Bug fixes
 - Collect and compare data via **adb tools** (systrace, dumpsy) for flutter app performance.
-- 
+- Preparing for tech speech
+- Winner detection
+
+**DAY 3**
+---------
+
+- Pitching the solution ! 
+
  
